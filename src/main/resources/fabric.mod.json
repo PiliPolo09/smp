@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "fightstick",
+  "version": "1.0.0",
+  "name": "Fight Stick",
+  "description": "Pick an opponent from the menu and fight",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["uz.fightstick.FightStickMod"],
+    "client": ["uz.fightstick.client.FightStickClient"]
+  },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
